@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "C:\\PROGRAMMING_NO_ONE_DRIVE\\inventory\\inventory_app"
+      ]
+    }
+  }
+}
